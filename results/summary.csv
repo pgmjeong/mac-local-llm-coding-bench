@@ -1,0 +1,12 @@
+run,model,mode,thinking,cpp_ac,csharp_ac,python_ac,total_ac,graded,new_hard_ac,output_tokens,thinking_tokens,input_tokens,turns,turn_limit_hits,minutes_at_4_parallel
+nemochonk-flash-omlx-low,NemoChonk-Flash-422B-A24B-Preview-oQ4e-mtp,single,low,24,24,20,68,70,8,179445,131728,40829,70,0,32
+nemochonk-flash-agent-nothink,NemoChonk-Flash-422B-A24B-Preview-oQ4e-mtp,agent,off,20,20,18,58,70,1,201764,0,4222686,750,8,49
+nemochonk-flash-agent-low,NemoChonk-Flash-422B-A24B-Preview-oQ4e-mtp,agent,low,24,25,20,69,70,9,220214,102322,2006542,449,0,44
+nemochonk-nano-omlx-low,NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp,single,low,24,23,19,66,70,9,203749,156238,40829,70,0,14
+nemochonk-nano-agent-nothink,NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp,agent,off,21,20,17,58,70,7,231829,0,5378839,910,13,22
+nemochonk-nano-agent-low,NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp,agent,low,23,25,20,68,70,9,238117,113913,2617843,524,0,19
+deepseek-1214-r2,DeepSeek-V4.1-Flash-1214-oQ2.5e-mtp,single,low,25,23,19,67,70,10,274351,221742,42271,70,0,34
+deepseek-1214-agent-nothink,DeepSeek-V4.1-Flash-1214-oQ2.5e-mtp,agent,off,23,20,19,62,70,4,228952,0,4684212,786,11,34
+deepseek-1214-agent-low,DeepSeek-V4.1-Flash-1214-oQ2.5e-mtp,agent,low,25,25,20,70,70,10,317879,192445,2578040,461,0,45
+muse-glimmer-oQ4e-low,Muse-Glimmer-1.5-30B-oQ4e,single,low,21,22,19,62,70,5,70646,18428,50229,70,0,8
+qwen-oQ6e-mlfix-low,Qwen3.8-Flash-Next-oQ6e-mtp (LoRA merged),single,low,22,20,,42,50,6,286584,238160,32032,50,0,19
