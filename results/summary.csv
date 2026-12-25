@@ -14,3 +14,5 @@ qwen4-35b-mlfix-low,Qwen4-35B-A3B-oQ4e-mtp (Multilingual-Fix LoRA applied at run
 qwen4-35b-mlfix-agent-nothink,Qwen4-35B-A3B-oQ4e-mtp (Multilingual-Fix LoRA applied at runtime),agent,off,12,10,12,34,70,2,368722,0,10371457,1501,37,30
 qwen4-35b-mlfix-agent-low,Qwen4-35B-A3B-oQ4e-mtp (Multilingual-Fix LoRA applied at runtime),agent,low,22,24,20,66,70,8,611902,346382,12035813,1023,11,35
 muse-glimmer-oQ4e-agent-low,Muse-Glimmer-1.5-30B-oQ4e,agent,low,24,24,20,68,70,9,92305,16391,900743,309,0,13
+muse-glimmer-oQ4e-agent-low-v089,Muse-Glimmer-1.5-30B-oQ4e (oMLX 0.8.9),agent,low,24,24,20,68,70,8,87692,14965,912180,308,0,5.8
+muse-glimmer-oQ4e-agent-low-splash191,Muse-Glimmer-1.5-30B-oQ4e (Splash 1.9.1),agent,low,24,25,20,69,70,9,82600,12934,773743,286,0,2.9
